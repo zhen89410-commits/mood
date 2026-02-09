@@ -59,7 +59,8 @@
             const [showStats, setShowStats] = useState(false);
 
             // IMPORTANT: Replace with your actual Gumroad product permalink
-            const GUMROAD_PRODUCT_PERMALINK = 'kV4HIwdFMz8_pE8UtWXhjA=='; // e.g., 'mood-journal-monthly'
+            const GUMROAD_PRODUCT_PERMALINK = 'tmsirr';
+			const GUMROAD_PRODUCT_ID = 'kV4HIwdFMz8_pE8UtWXhjA==';
 
             const moodIcons = {
                 excited: { icon: Zap, color: 'text-yellow-600', bg: 'bg-yellow-50', label: 'Excited', emoji: '⚡' },
@@ -106,7 +107,7 @@
                             'Content-Type': 'application/x-www-form-urlencoded',
                         },
                         body: new URLSearchParams({
-                            product_id: GUMROAD_PRODUCT_PERMALINK,
+                            product_id: GUMROAD_PRODUCT_ID,
                             license_key: key,
                             increment_uses_count: 'false'
                         })
